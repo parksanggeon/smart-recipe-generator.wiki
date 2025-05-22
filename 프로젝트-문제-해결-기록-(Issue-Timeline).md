@@ -12,7 +12,7 @@ Issue 목록
 | 2025-05-16 | OpenAI API integration confusion                   | ✅ Closed  | 
 | 2025-05-17 | TypeError: `recipes.map` is not a function         | ✅ Closed  |
 | 2025-05-17 | Missing `OPENAI_API_KEY` in `.env.local`           | ✅ Closed  |
-| 2025-05-17 | OpenAI quota exceeded (429 error)                  | ✅ Closed  |
+
 
 ---
 
@@ -53,14 +53,5 @@ Issue 목록
 - Solution:  
   - Added `OPENAI_API_KEY=sk-...` to `.env.local`  
   - Restarted server
-
----
-
-[#5] OpenAI Quota Exceeded (429)
-- Date: 2025-05-17  
-- Problem: Received 429 error  
-- Solution:  
-  - Switched to Azure OpenAI endpoint  
-  - Added error handling for quota issue
 
 
