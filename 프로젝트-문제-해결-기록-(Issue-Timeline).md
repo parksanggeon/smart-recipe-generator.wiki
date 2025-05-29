@@ -6,14 +6,20 @@
 
 Issue 목록
 
-| Date       | Title                                              | Status     |
-|------------|----------------------------------------------------|------------|
-| 2025-05-13 | Unsplash API key not applied                       | ✅ Closed  |
-| 2025-05-16 | OpenAI API integration confusion                   | ✅ Closed  | 
-| 2025-05-17 | TypeError: `recipes.map` is not a function         | ✅ Closed  |
-| 2025-05-17 | Missing `OPENAI_API_KEY` in `.env.local`           | ✅ Closed  |
-| 2025-05-17 | Missing `OPENAI_API_KEY` in `.env.local`           | ✅ Closed  |
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Date | Title | Status
+-- | -- | --
+2025-05-13 | Unsplash API key not applied | ✅ Closed
+2025-05-16 | OpenAI API integration confusion | ✅ Closed
+2025-05-17 | TypeError: recipes.map is not a function | ✅ Closed
+2025-05-17 | Missing OPENAI_API_KEY in .env.local | ✅ Closed
+2025-05-25 | API 라우트 validate-ingredient 오류 | ✅ Closed
 
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 
 ---
