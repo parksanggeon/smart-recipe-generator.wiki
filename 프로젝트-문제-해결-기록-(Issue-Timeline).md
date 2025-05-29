@@ -12,6 +12,8 @@ Issue 목록
 | 2025-05-16 | OpenAI API integration confusion                   | ✅ Closed  | 
 | 2025-05-17 | TypeError: `recipes.map` is not a function         | ✅ Closed  |
 | 2025-05-17 | Missing `OPENAI_API_KEY` in `.env.local`           | ✅ Closed  |
+| 2025-05-17 | Missing `OPENAI_API_KEY` in `.env.local`           | ✅ Closed  |
+
 
 
 ---
@@ -54,4 +56,19 @@ Issue 목록
   - Added `OPENAI_API_KEY=sk-...` to `.env.local`  
   - Restarted server
 
+---
 
+
+[#5] API 라우트 validate-ingredient 오류
+ - Date: 2025-05-25
+
+- Problem: Next.js API route /api/validate-ingredient does not export a default function
+
+- Error: Page /api/validate-ingredient does not export a default function.
+         at new U (node_modules/next/dist/compiled/next-server/pages-api.runtime.dev.js)
+         at eval (webpack-internal:///...)
+
+-Solution: 
+    - Added export default handler for Next.js API compatibility
+
+    - Included validation for missing ingredientName or userId in the request body
