@@ -1,4 +1,4 @@
-## 개요
+# 개요
 Smart Recipe Generator는 AI와 클라우드 기술을 활용하여 사용자가 입력한 재료를 기반으로 맞춤형 레시피를 생성하고, 이미지 및 음성까지 생성하는 통합 서비스입니다.
 
 레시피 데이터베이스를 활용하여 다양한 레시피를 추천
@@ -8,7 +8,7 @@ OpenAI API를 통해 레시피 및 이미지, 음성 생성
 클라우드 저장소(S3 등)와 연계한 이미지 업로드 및 저장
 
 
-##  기술 스택
+#  기술 스택
 Frontend: React (Next.js), Tailwind CSS
 
 Backend: Node.js (Express), Next.js API Routes
@@ -67,7 +67,7 @@ npm install
 npm run dev
 
 
-##  개발자 가이드
+#  개발자 가이드
 
 레시피 데이터 처리: /types 폴더 내 ExtendedRecipe, RecipeDocument 타입 정의
 
