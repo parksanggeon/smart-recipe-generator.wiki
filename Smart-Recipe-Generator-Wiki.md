@@ -24,7 +24,7 @@ Cloud: AWS S3 (또는 Cloudinary)
 CI/CD & Hosting: Vercel
 
 
-📦 주요 기능
+##  주요 기능
 
 ✅ 맞춤형 레시피 생성
 
