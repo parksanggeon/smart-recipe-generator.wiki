@@ -75,10 +75,9 @@ API 호출 유틸리티: utils/api.ts 내 call_api, getServerSidePropsUtility �
 
 AI 연동: OpenAI API 키를 .env.local에 추가하고, API 호출은 백엔드 라우트(/api/)에서 관리
 
-이미지 처리: 이미지 업로드는 AWS S3 (또는 Cloudinary), 생성은 OpenAI DALL·E
+
 
 🛠️ 유지보수 및 업데이트
-📢 Unsplash API는 현재 미사용 (이미지 처리는 OpenAI 및 직접 업로드로 대체)
 
 🔄 AI 기능 추가 예정: 레시피 단계별 이미지 생성, 개인화 추천 강화
 
