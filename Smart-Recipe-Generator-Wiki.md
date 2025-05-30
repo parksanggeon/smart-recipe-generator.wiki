@@ -67,7 +67,7 @@ npm install
 npm run dev
 
 
-## 개발자 가이드
+##  개발자 가이드
 
 레시피 데이터 처리: /types 폴더 내 ExtendedRecipe, RecipeDocument 타입 정의
 
